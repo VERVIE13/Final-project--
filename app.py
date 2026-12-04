@@ -79,7 +79,7 @@ def history_df():
 
 
 # ---------- Layout (UI/UX Lead) ----------
-st.title("🛠️ EngiCalc Suite")
+st.title("🛠️ CalTech")
 st.caption("Engineering Formula & Unit Converter | BES 212")
 
 tab_dash, tab_calc, tab_hist, tab_team = st.tabs(
